@@ -1,0 +1,26 @@
+{
+  "name": "BrandFlow",
+  "short_name": "BrandFlow",
+  "description": "Independent creator-led creative marketing studio. Bringing brands and creators together through stories that connect.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#ff5735",
+  "icons": [
+    {
+      "src": "/assets/mark.webp",
+      "sizes": "192x192",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/assets/mark.webp",
+      "sizes": "512x512",
+      "type": "image/webp",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["business", "marketing", "creative"],
+  "lang": "en",
+  "dir": "ltr"
+}

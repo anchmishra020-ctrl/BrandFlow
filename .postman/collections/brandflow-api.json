@@ -1,0 +1,245 @@
+{
+  "info": {
+    "name": "BrandFlow API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "description": "API collection for BrandFlow portfolio website\n\n**Endpoints:**\n- POST /api/enquiry - Submit a campaign enquiry\n\n**Rate Limiting:** 5 submissions per IP per 10 minutes\n\n**Validation:** All fields validated server-side with specific length and format requirements",
+    "version": {
+      "major": 1,
+      "minor": 0,
+      "patch": 0"
+    },
+    "contact": {
+      "name": "BrandFlow Team"
+    }
+  },
+  "item": [
+    {
+      "name": "Contact Form",
+      "description": "Contact page and enquiry form functionality",
+      "item": [
+        {
+          "name": "Submit Enquiry",
+          "description": "Submit a campaign enquiry through the contact form\n\n**Required fields:**\n- name (max 160 chars)\n- company (max 160 chars)\n- email (valid email format)\n- service (service interest)\n- brief (max 4000 chars)\n- privacy (must be checked)\n\n**Optional fields:**\n- budget\n- timeline",
+          "request": {
+            "method": "POST",
+            "header": [
+              {
+                "key": "Content-Type",
+                "value": "application/x-www-form-urlencoded",
+                "type": "text"
+              },
+              {
+                "key": "Accept",
+                "value": "text/html,application/json",
+                "type": "text"
+              }
+            ],
+            "url": {
+              "raw": "{{baseUrl}}/api/enquiry",
+              "host": ["{{baseUrl}}"],
+              "path": ["api", "enquiry"]
+            },
+            "body": {
+              "mode": "urlencoded",
+              "urlencoded": [
+                {
+                  "key": "name",
+                  "value": "Test Name",
+                  "type": "text",
+                  "description": "Your name (required, max 160 chars)"
+                },
+                {
+                  "key": "company",
+                  "value": "Test Company",
+                  "type": "text",
+                  "description": "Your brand or company name (required, max 160 chars)"
+                },
+                {
+                  "key": "email",
+                  "value": "test@example.com",
+                  "type": "text",
+                  "description": "Your work email (required, valid email format)"
+                },
+                {
+                  "key": "service",
+                  "value": "Influencer & creator marketing",
+                  "type": "text",
+                  "description": "Service interest (required)"
+                },
+                {
+                  "key": "brief",
+                  "value": "Test campaign enquiry brief description",
+                  "type": "text",
+                  "description": "Campaign message (required, max 4000 chars)"
+                },
+                {
+                  "key": "budget",
+                  "value": "",
+                  "type": "text",
+                  "description": "Budget range (optional)"
+                },
+                {
+                  "key": "timeline",
+                  "value": "",
+                  "type": "text",
+                  "description": "Campaign timeline (optional)"
+                },
+                {
+                  "key": "privacy",
+                  "value": "on",
+                  "type": "text",
+                  "description": "Privacy acknowledgement checkbox (must be 'on')"
+                }
+              ]
+            }
+          },
+          "response": [
+            {
+              "name": "Success (201)",
+              "code": 201,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "application/json",
+                  "type": "text"
+                }
+              ],
+              "body": "{\n  \"message\": \"Thank you. Your campaign enquiry has been received.\"\n}",
+              "comment": "Enquiry saved successfully"
+            },
+            {
+              "name": "Bad Request (400)",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "text/html; charset=utf-8",
+                  "type": "text"
+                }
+              ],
+              "body": "Please check the required fields and try again.",
+              "comment": "Validation error - missing or invalid required fields"
+            },
+            {
+              "name": "Privacy Required (400)",
+              "code": 400,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "text/html; charset=utf-8",
+                  "type": "text"
+                }
+              ],
+              "body": "Enter a valid email and acknowledge the privacy notice.",
+              "comment": "Valid email required and privacy checkbox not checked"
+            },
+            {
+              "name": "Payload Too Large (413)",
+              "code": 413,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "text/html; charset=utf-8",
+                  "type": "text"
+                }
+              ],
+              "body": "Please shorten your message and try again.",
+              "comment": "Brief field exceeds 4000 character limit"
+            },
+            {
+              "name": "Rate Limited (429)",
+              "code": 429,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "text/html; charset=utf-8",
+                  "type": "text"
+                }
+              ],
+              "body": "Please try again in ten minutes.",
+              "comment": "Rate limit exceeded (5 requests per 10 minutes)"
+            },
+            {
+              "name": "Service Unavailable (503)",
+              "code": 503,
+              "header": [
+                {
+                  "key": "Content-Type",
+                  "value": "text/html; charset=utf-8",
+                  "type": "text"
+                }
+              ],
+              "body": "Your enquiry could not be saved. Please try again.",
+              "comment": "Server error saving enquiry"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "Page Rendering",
+      "description": "Server-rendered HTML pages",
+      "item": [
+        {
+          "name": "GET Home Page",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/",
+              "host": ["{{baseUrl}}"],
+              "path": [""]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Work Page",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/work",
+              "host": ["{{baseUrl}}"],
+              "path": ["work"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Services Page",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/services",
+              "host": ["{{baseUrl}}"],
+              "path": ["services"]
+            }
+          },
+          "response": []
+        },
+        {
+          "name": "GET Contact Page",
+          "request": {
+            "method": "GET",
+            "header": [],
+            "url": {
+              "raw": "{{baseUrl}}/contact",
+              "host": ["{{baseUrl}}"],
+              "path": ["contact"]
+            }
+          },
+          "response": []
+        }
+      ]
+    }
+  ],
+  "variable": [
+    {
+      "key": "baseUrl",
+      "value": "http://localhost:3000",
+      "type": "string"
+    }
+  ]
+}

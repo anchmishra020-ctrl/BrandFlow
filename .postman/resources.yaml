@@ -1,0 +1,4 @@
+collections:
+  - path: .postman/collections/brandflow-api.json
+environments:
+  - path: .postman/environments/brandflow-env.json

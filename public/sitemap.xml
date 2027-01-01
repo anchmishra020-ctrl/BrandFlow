@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://brandflow.example.com/</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/work</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/work" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/work/kopartner</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/work/kopartner" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/services</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/services" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/about</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/about" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/creators</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/creators" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/contact</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/contact" />
+  </url>
+  <url>
+    <loc>https://brandflow.example.com/privacy</loc>
+    <lastmod>2024-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://brandflow.example.com/privacy" />
+  </url>
+</urlset>

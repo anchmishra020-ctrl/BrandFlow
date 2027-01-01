@@ -1,0 +1,7 @@
+private/
+.netlify
+dist/
+node_modules/
+.brandflow-site/
+
+

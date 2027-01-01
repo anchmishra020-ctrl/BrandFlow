@@ -1,0 +1,14 @@
+# BrandFlow robots.txt
+User-agent: *
+Allow: /
+
+# Sitemap
+Sitemap: https://brandflow.example.com/sitemap.xml
+
+# Disallow private/admin paths
+Disallow: /api/
+Disallow: /private/
+Disallow: /*.json$
+
+# Crawl-delay for respectful crawling
+Crawl-delay: 10
